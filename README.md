@@ -1,1 +1,1 @@
-# project-1.
+# project-1.![Circuit Schematic](your-image-filename.png)
